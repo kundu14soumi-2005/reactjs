@@ -1,0 +1,30 @@
+.banner {
+  background-color: #004080;   /* Deep blue background */
+  color: white;                /* White text */
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 8px;
+}
+
+.conference-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ffcc00; /* Yellow accent */
+}
+
+.conference-name {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.conference-date {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffcc00; /* Yellow accent for date */
+}
+
+.calendar-icon {
+  margin-right: 8px;
+}

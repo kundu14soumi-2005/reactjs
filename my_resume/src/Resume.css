@@ -1,0 +1,33 @@
+.resume {
+  width: 70%;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.Photo-img {
+  width: 100px;       /* reduced size */
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border: 3px solid #007acc;
+}
+
+.section {
+  margin: 20px 0;
+}
+
+.section h3 {
+  color: #007acc;
+  border-bottom: 2px solid #007acc; /* underline after heading */
+  padding-bottom: 5px;
+  display: inline-block;            /* keeps underline tight to text */
+}

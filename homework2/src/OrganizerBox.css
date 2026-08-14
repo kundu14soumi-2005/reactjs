@@ -1,0 +1,28 @@
+.organizer-box {
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+  width: 600px;
+  margin: 30px auto;
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fdfdfd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.organizer-box .title {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.organizer-box .highlight {
+  font-weight: bold;
+  color: #d32f2f; /* red accent */
+  font-size: 18px;
+  background-color: #fff3cd; /* light yellow background */
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
